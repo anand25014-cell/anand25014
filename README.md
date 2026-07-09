@@ -56,7 +56,7 @@ Building scalable systems at the intersection of **distributed systems, computer
 
 ## 🏆 Achievements
 
-- **GATE CSE 2025:** 98.4 Percentile (Top 2% Nationwide)
+- **GATE CSE 2025:** 
 - M.Tech CSE @ IIIT Delhi
 - Former Software Development Engineer Intern @ Cirrus
 
@@ -64,5 +64,5 @@ Building scalable systems at the intersection of **distributed systems, computer
 
 ## 📫 Connect
 
-- **LinkedIn:** *(Add your LinkedIn URL here)*
+- **LinkedIn:** *(https://www.linkedin.com/in/anand-iiitd-2a2334389/)*
 - **Email:** anand25014@iiitd.ac.in
